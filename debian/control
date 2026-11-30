@@ -12,6 +12,8 @@ Depends: ${misc:Depends},
  kde-plasma-desktop,
  sddm,
  pardus-common-desktop,
+ pardus-kde-settings,
+ pardus-plasma-welcome,
  plasma-nm,
  konsole,
  dolphin
