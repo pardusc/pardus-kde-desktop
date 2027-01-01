@@ -1,3 +1,11 @@
+pardus-kde-desktop (2027.01.01) yirmibes; urgency=medium
+
+  * Replace kde-plasma-desktop with explicit dependencies, drop kde-baseapps (avoids konqueror)
+  * Add gwenview
+  * Sort alphabetically
+
+ -- Aliberk Sandıkçı <git@asandikci.com>  Fri, 01 Jan 2027 07:41:02 +0300
+
 pardus-kde-desktop (2026.11.30) yirmibes; urgency=medium
 
   * Depend on pardus-kde-settings and pardus-plasma-welcome.
