@@ -23,7 +23,6 @@ Depends: ${misc:Depends},
  upower
 Recommends:
  ark,
- calamares,
  cups,
  gwenview,
  kate,
