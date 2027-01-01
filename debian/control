@@ -9,28 +9,40 @@ Homepage: https://github.com/pardusc/pardus-kde-desktop
 Package: pardus-kde-desktop
 Architecture: all
 Depends: ${misc:Depends},
- kde-plasma-desktop,
- sddm,
+ dolphin,
+ kdialog,
+ konsole,
  pardus-common-desktop,
  pardus-kde-settings,
  pardus-plasma-welcome,
+ plasma-desktop,
  plasma-nm,
- konsole,
- dolphin
+ plasma-workspace,
+ sddm,
+ udisks2,
+ upower
 Recommends:
  ark,
  calamares,
  cups,
+ gwenview,
  kate,
+ kde-inotify-survey,
+ keditbookmarks,
+ kfind,
+ kwin-x11,
+ kwrite,
+ libpam-fprintd,
  mpv,
  okular,
  pardus-about,
  pardus-image-writer,
  pardus-package-installer,
+ pardus-software,
  pardus-update,
  pardus-usb-formatter,
- pardus-software,
  power-profiles-daemon,
- unrar-free
+ unrar-free,
+ webext-plasma-browser-integration
 Description: KDE based Pardus desktop
  This metapackage installs a KDE Plasma desktop on your Pardus system.
